@@ -10,8 +10,8 @@
 <div class="glass"><div class="filters"><input id="search" placeholder="Поиск по нику или имени"><select id="filter"><option value="all">Все статусы</option><option value="pending">На рассмотрении</option><option value="approved">Одобрено</option><option value="rejected">Отклонено</option></select></div><div class="tablewrap"><table><thead><tr><th>Пользователь</th><th>Trust Score</th><th>Статус</th><th>Красные флаги</th><th>Дата</th><th></th></tr></thead><tbody id="rows"><tr><td colspan="6" class="empty">Нет загруженных заявок</td></tr></tbody></table></div><div class="muted" id="count" style="margin-top:12px"></div></div></section>
 </main><div class="modal" id="modal"><div class="dialog"><button class="btn gray" id="close" style="float:right">Закрыть</button><h2 id="title">Заявка</h2><div id="body"></div><label for="note">Комментарий модератора</label><textarea id="note" placeholder="Комментарий будет виден пользователю"></textarea><div class="actions"><button class="btn green" id="approve">Одобрить и снять ограничения ✅</button><button class="btn red" id="reject">Отклонить ❌</button></div><div class="error" id="modalError"></div></div></div>
 <script>
-const SUPABASE_URL="https://YOUR-PROJECT.supabase.co";
-const SUPABASE_ANON_KEY="YOUR_SUPABASE_ANON_KEY";
+const SUPABASE_URL="https://ifsokgkfatghsxeoqofl.supabase.co";
+const SUPABASE_ANON_KEY="sb_publishable_WlIcNs2dJz_Se_wJEXM-FA_5IFGi8OL";
 const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
 const $=id=>document.getElementById(id);let adminKey="",items=[],selected=null;
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
